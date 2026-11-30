@@ -246,6 +246,18 @@
             font-size: 17px;
         }
 
+        /* RESUME PDF */
+
+        .resume-embed {
+            width: 100%;
+            height: 1100px;
+
+            border: 3px solid #333;
+            border-radius: 12px;
+
+            background: #f3f3f3;
+        }
+
         /* BUTTONS */
 
         .buttons {
@@ -309,6 +321,10 @@
 
             .skill-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .resume-embed {
+                height: 600px;
             }
 
         }
@@ -667,6 +683,51 @@
                     questions and issues, and help maintain efficient
                     front-end operations.
                 </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RESUME PDF -->
+
+        <div class="experience-section">
+
+            <h2 class="section-title">
+                My Resume
+            </h2>
+
+            <object
+                class="resume-embed"
+                data="Updated_RES_NL.pdf#view=FitH"
+                type="application/pdf">
+
+                <p>
+                    Your browser can't display the PDF here.
+                    <a href="Updated_RES_NL.pdf">Open the resume</a> instead.
+                </p>
+
+            </object>
+
+            <div class="buttons" style="margin-top: 20px;">
+
+                <a
+                    href="Updated_RES_NL.pdf"
+                    target="_blank"
+                    class="button">
+
+                    Open Full Size
+
+                </a>
+
+                <a
+                    href="Updated_RES_NL.pdf"
+                    download="Nathan_Lewis_Resume.pdf"
+                    class="button back-button">
+
+                    Download PDF
+
+                </a>
 
             </div>
 
