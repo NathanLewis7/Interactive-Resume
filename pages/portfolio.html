@@ -695,9 +695,9 @@
 
             <div class="project-header">
 
-                <h2>SQL Server Project</h2>
+                <h2>SQL Server Project: Clinic Database</h2>
 
-                <p>SQL Server • T-SQL • Database Design</p>
+                <p>SQL Server • T-SQL • Database Design • ERD</p>
 
             </div>
 
@@ -706,17 +706,17 @@
                 <div class="pdf-preview">
 
                     <object class="pdf-frame"
-                            data="pdfs/SQL_Server_Project.pdf#toolbar=0&navpanes=0&view=FitH"
+                            data="pdfs/SQL_Project.pdf#toolbar=0&navpanes=0&view=FitH"
                             type="application/pdf"
-                            aria-label="Preview of the SQL Server Project">
+                            aria-label="Preview of the SQL Server Project ERD and code">
                         <div class="pdf-fallback">
                             Preview not available in this browser.
-                            <a href="pdfs/SQL_Server_Project.pdf" target="_blank" rel="noopener">Open the PDF</a>
+                            <a href="pdfs/SQL_Project.pdf" target="_blank" rel="noopener">Open the PDF</a>
                         </div>
                     </object>
 
                     <div class="pdf-actions">
-                        <a class="download-btn" href="pdfs/SQL_Server_Project.pdf" download="SQL Server Project.pdf">Download PDF</a>
+                        <a class="download-btn" href="pdfs/SQL_Project.pdf" download="SQL Server Project.pdf">Download PDF</a>
                     </div>
 
                 </div>
@@ -724,24 +724,24 @@
                 <h3>Project Overview</h3>
 
                 <p>
-                    This project is a pet store database built in SQL Server. A single script creates a database called dbpetstore, builds two related tables, fills them with sample data, and then checks the results with a few queries.
+                    This project is a clinic database built in SQL Server. It tracks patients, physicians, medications, prescriptions, and treatments across seven related tables. A single script creates a database called clinic_db, builds the tables, loads sample data, and then checks the results with queries. The PDF above starts with an entity relationship diagram (ERD) that I generated from the finished database, followed by the full script.
                 </p>
 
                 <h3>My Role</h3>
 
                 <p>
-                    I wrote the whole script myself, from creating the database and designing the tables to choosing the data types, setting up the keys, and adding the sample records.
+                    I wrote the T-SQL script that builds the database, including choosing the data types, setting up the keys and rules for each table, and adding and verifying the sample records. After the database was built, I generated the ERD from it to show how the tables relate to each other.
                 </p>
 
                 <h3>What I Built</h3>
 
                 <div class="skill-grid">
-                    <div class="skill">Database Creation Script</div>
-                    <div class="skill">Pet Store Table</div>
-                    <div class="skill">Pet Table</div>
+                    <div class="skill">Entity Relationship Diagram</div>
+                    <div class="skill">Seven Related Tables</div>
                     <div class="skill">Primary and Foreign Keys</div>
-                    <div class="skill">Cascading Updates and Deletes</div>
-                    <div class="skill">Sample Data Inserts</div>
+                    <div class="skill">Unique and Check Constraints</div>
+                    <div class="skill">Linking Table for Prescriptions and Treatments</div>
+                    <div class="skill">Sample Data and Row Counts</div>
                 </div>
 
                 <h3>Main Challenge</h3>
@@ -749,11 +749,11 @@
                 <div class="challenge">
 
                     <p>
-                        The hardest part was connecting the two tables correctly. Every pet has to belong to a store, so the pet table uses a foreign key that points back to the pet store table, and the stores have to exist before any pets can be added.
+                        The hardest part was connecting the tables correctly. Prescriptions link patients to medications, treatments link patients to physicians and procedures, and a separate table links each prescription to the treatment it belongs to. Every one of those links is a foreign key, so the data has to be loaded in a way that keeps all of them valid.
                     </p>
 
                     <p>
-                        I also wanted the script to be re-runnable. It checks whether the database and tables already exist and removes them first, so I can run it again from a clean start every time.
+                        The linking table also taught me about cascading rules. SQL Server gives an error when two cascading paths lead to the same table, so only one of its foreign keys can cascade updates. To load the data, I turned off the constraints before the inserts and then turned them back on and checked them afterward. The script is also re-runnable, because it drops the database and tables first if they already exist.
                     </p>
 
                 </div>
@@ -763,7 +763,7 @@
                 <div class="skill-grid">
                     <div class="skill">SQL Server</div>
                     <div class="skill">T-SQL</div>
-                    <div class="skill">Table Design</div>
+                    <div class="skill">ERD and Table Design</div>
                     <div class="skill">Data Types and Constraints</div>
                     <div class="skill">Relational Databases</div>
                     <div class="skill">SELECT Queries</div>
@@ -785,11 +785,11 @@
                 <div class="learning">
 
                     <p>
-                        This project taught me how the tables in a database are tied together. I learned how primary keys and foreign keys keep the data consistent, and how cascading rules update or delete related records automatically.
+                        This project taught me how the tables in a larger database are tied together. I learned how primary keys, foreign keys, and unique constraints keep the data consistent, and how a linking table connects two tables that would otherwise have no direct relationship.
                     </p>
 
                     <p>
-                        I also practiced picking data types that fit the data, such as short codes for states and decimals for prices.
+                        I also practiced using rules to protect the data, such as checks that require a valid zip code, phone number, and price, and a default value for the state. Verifying the work with a SELECT for every table and a row count query showed me how to confirm that a script did what I expected.
                     </p>
 
                 </div>
@@ -799,7 +799,7 @@
                 <div class="future">
 
                     <p>
-                        The database only has two tables right now. I would add tables for customers and sales, then write queries that join them together to answer questions like which store sells the most pets.
+                        The number of refills is stored as text, so one sample row accepted letters in that column. I would store it as a number and store Social Security numbers as text so leading zeros are not lost. I would also write queries that join the tables together to answer questions like which medications each patient has been prescribed and which physician performed each treatment.
                     </p>
 
                 </div>
