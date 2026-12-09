@@ -364,22 +364,22 @@
         </div>
 
         <div class="project-index">
-            <a href="#poker">Poker Game</a>
+            <a href="#network">Network Project</a>
             <a href="#streaming">Streaming Website</a>
             <a href="#sql">SQL Server Project</a>
             <a href="#rproject">R Project</a>
         </div>
 
 
-        <!-- PROJECT 1: POKER -->
+        <!-- PROJECT 1: NETWORK BUILDING PROJECT -->
 
-        <div class="project" id="poker">
+        <div class="project" id="network">
 
             <div class="project-header">
 
-                <h2>Poker Game</h2>
+                <h2>Network Building Project</h2>
 
-                <p>Java • GUI Development • Game Logic • AI</p>
+                <p>Network Design • VLANs • Firewall Policy • Cabling • Equipment Selection</p>
 
             </div>
 
@@ -388,17 +388,17 @@
                 <div class="pdf-preview">
 
                     <object class="pdf-frame"
-                            data="pdfs/PokerGUI_Code_Formatted.pdf#toolbar=0&navpanes=0&view=FitH"
+                            data="pdfs/Network_Building_Project.pdf#toolbar=0&navpanes=0&view=FitH"
                             type="application/pdf"
-                            aria-label="Preview of the Poker Game code">
+                            aria-label="Preview of the Network Building Project report">
                         <div class="pdf-fallback">
                             Preview not available in this browser.
-                            <a href="pdfs/PokerGUI_Code_Formatted.pdf" target="_blank" rel="noopener">Open the PDF</a>
+                            <a href="pdfs/Network_Building_Project.pdf" target="_blank" rel="noopener">Open the PDF</a>
                         </div>
                     </object>
 
                     <div class="pdf-actions">
-                        <a class="download-btn" href="pdfs/PokerGUI_Code_Formatted.pdf" download="Poker Game Code.pdf">Download PDF</a>
+                        <a class="download-btn" href="pdfs/Network_Building_Project.pdf" download="Network Building Project.pdf">Download PDF</a>
                     </div>
 
                 </div>
@@ -406,35 +406,40 @@
                 <h3>Project Overview</h3>
 
                 <p>
-                    This project is a 1v1 Texas Hold'em poker game
-                    developed in Java. I designed the application
-                    around a graphical user interface that allows
-                    the player to interact with the game through
-                    buttons for checking, calling, raising, and
-                    folding. Both players start with $1000, the
-                    blinds are $10 and $20, and the match ends when
-                    one player runs out of chips.
+                    This is the final project for LIS 4482, Networks and Telecommunications. My team of four designed a secure, affordable network for the Digital Skills and Education Center, a nonprofit that offers free computer training to underserved communities. The design covers a first floor and a fifth floor for about 45 staff, interns, and volunteers, with 20 workstations, managed switches, wireless access points, a central server, printers, security cameras, and a 1 Gbps fiber connection.
+                </p>
+
+                <p>
+                    The network is split into nine VLANs, such as Students, Teachers, Staff, and Cameras, and a default-deny firewall controls which groups can reach each other. This was a design project, so the result is a complete plan with diagrams, policies, and an equipment list rather than a network that was physically installed. The PDF above is our full team report.
                 </p>
 
                 <h3>My Role</h3>
 
                 <p>
-                    I served as the project manager and developer.
-                    I worked on the game's design and implementation,
-                    including the graphical interface, card system,
-                    betting mechanics, player management, and
-                    artificial intelligence opponent.
+                    This was a team project, and I was responsible for specific parts of the report rather than the whole thing. My parts were:
+                </p>
+
+                <ul>
+                    <li>The written overview of the design, which explains the layout of the equipment rooms, the switching and cabling, and how the devices and VLANs connect</li>
+                    <li>The network policies, including protocols, naming conventions, power and environment, device placement, and network management</li>
+                    <li>Appendix A, the physical network diagram of both floors</li>
+                    <li>Appendix B, the logical network diagram, including the VLAN table and the firewall rules</li>
+                    <li>Picking out the specific equipment the team planned to use</li>
+                </ul>
+
+                <p>
+                    My teammates handled the other sections, including the executive summary, the security policies, the disaster recovery plan, and the budget.
                 </p>
 
                 <h3>What I Built</h3>
 
                 <div class="skill-grid">
-                    <div class="skill">Java Swing GUI</div>
-                    <div class="skill">Poker Game Logic</div>
-                    <div class="skill">AI Opponent</div>
-                    <div class="skill">Betting System</div>
-                    <div class="skill">Card Evaluation</div>
-                    <div class="skill">Game State Management</div>
+                    <div class="skill">Written Network Overview</div>
+                    <div class="skill">Network Policies</div>
+                    <div class="skill">Physical Network Diagram</div>
+                    <div class="skill">Logical Network Diagram</div>
+                    <div class="skill">VLAN Table and Firewall Rules</div>
+                    <div class="skill">Equipment Selection</div>
                 </div>
 
                 <h3>Main Challenge</h3>
@@ -442,23 +447,11 @@
                 <div class="challenge">
 
                     <p>
-                        One of the more difficult parts of the project
-                        was creating the betting and AI decision-making
-                        system. The game had to keep track of player
-                        contributions, the pot, blinds, betting rounds,
-                        and whose turn it was. The dealer button also
-                        alternates every hand, which changes who posts
-                        the small blind and who acts first.
+                        The biggest challenge was designing a network that keeps different groups apart without becoming too complicated. Students, teachers, staff, the director, cameras, printers, the server, and personal phones all need different levels of access, so each group got its own VLAN and all of the routing goes through one gateway. I had to explain that design in the written overview and show it in both diagrams, with a 23-rule default-deny firewall deciding what can talk to what.
                     </p>
 
                     <p>
-                        I also had to create logic that evaluates poker
-                        hands, including pairs, two pair, three of a
-                        kind, straights, flushes, full houses, four of
-                        a kind, straight flushes, and royal flushes.
-                        The AI uses the strength of its hand to decide
-                        whether to check, bet, call, raise, or fold, and
-                        it occasionally bluffs with a weak hand.
+                        The equipment also had to fit a nonprofit budget. I picked affordable, compatible equipment for each part of the design, then worked to make the physical diagram, the logical diagram, the policies, and the equipment list all agree with each other, such as the 48-port and 18-port switches and the single trunk cable that connects the two floors.
                     </p>
 
                 </div>
@@ -466,23 +459,23 @@
                 <h3>Technical Skills</h3>
 
                 <div class="skill-grid">
-                    <div class="skill">Java</div>
-                    <div class="skill">Object-Oriented Programming</div>
-                    <div class="skill">Java Swing</div>
-                    <div class="skill">Event Handling</div>
-                    <div class="skill">Data Structures</div>
-                    <div class="skill">Game Logic</div>
+                    <div class="skill">Network Design</div>
+                    <div class="skill">VLAN Segmentation</div>
+                    <div class="skill">IP Addressing and DHCP</div>
+                    <div class="skill">Firewall Rules</div>
+                    <div class="skill">Cat5e Cabling and Switching</div>
+                    <div class="skill">Network Diagramming</div>
                 </div>
 
                 <h3>Transferable Skills</h3>
 
                 <div class="skill-grid">
-                    <div class="skill">Problem Solving</div>
-                    <div class="skill">Project Management</div>
-                    <div class="skill">Debugging</div>
-                    <div class="skill">Organization</div>
-                    <div class="skill">Critical Thinking</div>
-                    <div class="skill">Persistence</div>
+                    <div class="skill">Teamwork</div>
+                    <div class="skill">Technical Writing</div>
+                    <div class="skill">Researching Equipment</div>
+                    <div class="skill">Attention to Detail</div>
+                    <div class="skill">Planning</div>
+                    <div class="skill">Working Within a Budget</div>
                 </div>
 
                 <h3>What I Learned</h3>
@@ -490,17 +483,11 @@
                 <div class="learning">
 
                     <p>
-                        This project helped me move beyond writing
-                        individual pieces of code and taught me how
-                        those pieces work together to create a complete
-                        application.
+                        This project taught me how a network is planned from the wires up. Creating Appendix A and Appendix B showed me the difference between a physical diagram, which shows where the devices and cables go, and a logical diagram, which shows how the devices are grouped into VLANs and who is allowed to reach whom.
                     </p>
 
                     <p>
-                        I gained experience designing a graphical
-                        interface, managing game states, creating
-                        decision-making logic, and debugging a
-                        larger Java application.
+                        I also learned how much a network depends on its policies as well as its hardware. VLANs, a default-deny firewall, restricted SSH access, and a locked equipment room all work together, and the equipment list, diagrams, and policies have to agree with each other. Working on a four-person report also taught me to coordinate my sections with my teammates' work.
                     </p>
 
                 </div>
@@ -510,12 +497,7 @@
                 <div class="future">
 
                     <p>
-                        The AI's decisions are still fairly simple and
-                        can sometimes fold a strong hand, so the next
-                        step is tuning how it weighs hand strength
-                        against the size of a bet. I would also add
-                        better tie-breaking when both players have the
-                        same type of hand.
+                        Everything in the design goes through a single gateway and a single internet connection, so if either one fails the whole network goes down. Next time I would use an SD-WAN with more than one internet connection to give the network true redundancy, and I would add a second link between the floors. I would also build the design in a network simulator to test the VLANs and firewall rules before buying any equipment.
                     </p>
 
                 </div>
