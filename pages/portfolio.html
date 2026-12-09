@@ -815,9 +815,9 @@
 
             <div class="project-header">
 
-                <h2>R Project</h2>
+                <h2>R Project: What Makes a Video Game Sell?</h2>
 
-                <p>R • Data Analysis • dplyr • ggplot2</p>
+                <p>R • Data Analysis • dplyr • ggplot2 • Data Visualization</p>
 
             </div>
 
@@ -828,7 +828,7 @@
                     <object class="pdf-frame"
                             data="pdfs/R_Project.pdf#toolbar=0&navpanes=0&view=FitH"
                             type="application/pdf"
-                            aria-label="Preview of the R Project">
+                            aria-label="Preview of the R Project poster and code">
                         <div class="pdf-fallback">
                             Preview not available in this browser.
                             <a href="pdfs/R_Project.pdf" target="_blank" rel="noopener">Open the PDF</a>
@@ -844,24 +844,48 @@
                 <h3>Project Overview</h3>
 
                 <p>
-                    This project analyzes a video game sales data set in R. It is also a measurable checkpoint toward my final project. The main question is: what factors are associated with higher video game sales?
+                    This is my final project for LIS 4701 at FSU. I analyzed the Video Game Sales data set (vgsales.csv from Kaggle, scraped from VGChartz) in R to answer one main question: what factors are associated with higher video game sales? The PDF above has my research poster on the first page, followed by the full R code.
+                </p>
+
+                <p>
+                    I broke the main question into four smaller ones: which genres have the highest global sales, which platforms have the highest global sales, how genres and platforms relate to sales, and whether different regions prefer different genres.
+                </p>
+
+                <h3>Audience</h3>
+
+                <p>
+                    I wrote this for game developers. Whether it is Epic Games, EA, or Activision, knowing the statistical trends in gaming sales can help a developer decide what to build and where to release it.
                 </p>
 
                 <h3>My Role</h3>
 
                 <p>
-                    I wrote the R code, built the visualization, and wrote up the research question and the smaller questions that break it down.
+                    I wrote all of the R code, built the five visualizations, chose the color scheme, and designed the research poster that presents the results.
                 </p>
 
                 <h3>What I Built</h3>
 
                 <div class="skill-grid">
-                    <div class="skill">Sales by Genre</div>
-                    <div class="skill">Sales by Platform</div>
-                    <div class="skill">Platform and Genre Comparison</div>
-                    <div class="skill">Regional Sales Reshaping</div>
-                    <div class="skill">Faceted Scatter Plot</div>
-                    <div class="skill">Written Analysis</div>
+                    <div class="skill">Sales by Genre Chart</div>
+                    <div class="skill">Top 10 Platforms Chart</div>
+                    <div class="skill">Platform and Genre Stacked Chart</div>
+                    <div class="skill">Regional Genre Comparison</div>
+                    <div class="skill">Year, Genre, and Platform Line Charts</div>
+                    <div class="skill">Research Poster</div>
+                </div>
+
+                <h3>What the Data Showed</h3>
+
+                <div class="learning">
+
+                    <p>
+                        Action is the best-selling genre overall, followed by Sports and Shooter. The platforms with the highest global sales are the PS2, Xbox 360, and PS3.
+                    </p>
+
+                    <p>
+                        Regions do not buy the same kinds of games. North America sells the most in most genres, but Japan's Role-Playing sales are close to North America's, which shows how a game that does well in one region can have a different audience in another.
+                    </p>
+
                 </div>
 
                 <h3>Main Challenge</h3>
@@ -869,9 +893,12 @@
                 <div class="challenge">
 
                     <p>
-                        The biggest challenge was working with data that had to be grouped and reshaped before it could be compared. I had to total global sales by genre, by platform, and by both together, and then reshape the regional sales columns so the regions could be compared side by side.
+                        The biggest challenge was preparing the data so it could be compared. I had to total global sales by genre, by platform, and by both together, then reshape the four regional sales columns into one long table so the regions could be graphed side by side.
                     </p>
 
+                    <p>
+                        The final chart needed extra cleanup. The release year had "N/A" values that I removed before converting the column to numbers, I limited the chart to six major platforms and the years 2000 to 2016, and I renamed the Platform genre to Platformer so it would not be confused with the Platform column. I also kept the same genre colors across the charts so they are easy to read together.
+                    </p>
 
                 </div>
 
@@ -882,7 +909,7 @@
                     <div class="skill">dplyr</div>
                     <div class="skill">tidyverse</div>
                     <div class="skill">ggplot2</div>
-                    <div class="skill">Data Grouping and Summaries</div>
+                    <div class="skill">Data Cleaning and Reshaping</div>
                     <div class="skill">Data Visualization</div>
                 </div>
 
@@ -890,9 +917,9 @@
 
                 <div class="skill-grid">
                     <div class="skill">Problem Solving</div>
-                    <div class="skill">Independent Learning</div>
                     <div class="skill">Critical Thinking</div>
                     <div class="skill">Asking Good Questions</div>
+                    <div class="skill">Presenting Information Clearly</div>
                     <div class="skill">Attention to Detail</div>
                     <div class="skill">Persistence</div>
                 </div>
@@ -902,11 +929,11 @@
                 <div class="learning">
 
                     <p>
-                        This project showed me how a big question can be split into smaller questions that the data can actually answer. Each smaller question became its own grouped summary.
+                        This project showed me how a big question can be split into smaller questions that the data can actually answer. Each smaller question became its own grouped summary and its own chart, and together they built toward the main question.
                     </p>
 
                     <p>
-                        I also learned how much a clear chart helps, since the plot of sales by year, genre, and platform shows patterns that a table of numbers hides.
+                        I also learned how much the way data is presented matters. Choosing the right chart type, consistent colors, and clear titles made the patterns much easier to see, and putting everything on one poster taught me to explain results for a specific audience.
                     </p>
 
                 </div>
@@ -916,7 +943,7 @@
                 <div class="future">
 
                     <p>
-                        I would finish the regional comparison, write out what the results say, and look at more factors than genre and platform, such as the year a game was released.
+                        The last chart has a lot of overlapping lines, so I would split it up by genre to make the trends easier to follow. I would also look at more factors than genre, platform, region, and year, such as the publisher, and test whether the patterns I found are statistically meaningful instead of only comparing totals.
                     </p>
 
                 </div>
